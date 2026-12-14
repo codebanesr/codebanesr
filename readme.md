@@ -8,7 +8,7 @@ I made a short film about it, *Singularity*. Every frame is drawn in your
 browser from shader code.
 
 - Watch: [shanur.xyz/singularity](https://shanur.xyz/singularity/)
-- Source: [codebanesr/shanur-xyz](https://github.com/codebanesr/shanur-xyz)
+- Source: [codebanesr/shanur](https://github.com/codebanesr/shanur)
 
 > This hasn't happened. Not yet. We're still here. Building, failing, trying
 > again. The machines will learn whatever we teach them.
